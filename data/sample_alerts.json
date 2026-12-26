@@ -1,0 +1,30 @@
+
+[
+  {
+    "event_id": "SOC-001",
+    "event_type": "failed_login",
+    "username": "admin",
+    "source_ip": "203.0.113.45",
+    "failed_attempts": 25,
+    "time_window_minutes": 2,
+    "system": "linux-server-01"
+  },
+  {
+    "event_id": "SOC-002",
+    "event_type": "successful_login",
+    "username": "analyst",
+    "source_ip": "198.51.100.20",
+    "failed_attempts": 0,
+    "time_window_minutes": 5,
+    "system": "linux-server-02"
+  },
+  {
+    "event_id": "SOC-003",
+    "event_type": "failed_login",
+    "username": "root",
+    "source_ip": "192.0.2.80",
+    "failed_attempts": 8,
+    "time_window_minutes": 1,
+    "system": "linux-server-03"
+  }
+]
